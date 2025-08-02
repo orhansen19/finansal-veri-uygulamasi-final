@@ -1,0 +1,6 @@
+{
+  "intervalSeconds": 5,
+  "maxPublishCount": 1000,
+  "minPrice": 50.2,
+  "maxPrice": 48.0
+}

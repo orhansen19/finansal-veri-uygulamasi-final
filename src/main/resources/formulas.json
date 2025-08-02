@@ -1,0 +1,16 @@
+{
+  "USDTRY_bid": "(PF1_USDTRY_bid + PF2_USDTRY_bid) / 2",
+  "USDTRY_ask": "(PF1_USDTRY_ask + PF2_USDTRY_ask) / 2",
+  
+  "EURUSD_bid": "(PF1_EURUSD_bid + PF2_EURUSD_bid) / 2",
+  "EURUSD_ask": "(PF1_EURUSD_ask + PF2_EURUSD_ask) / 2",
+  
+  "GBPUSD_bid": "(PF1_GBPUSD_bid + PF2_GBPUSD_bid) / 2",
+  "GBPUSD_ask": "(PF1_GBPUSD_ask + PF2_GBPUSD_ask) / 2",
+
+  "EURTRY_bid": "EURUSD_bid * USDMID",
+  "EURTRY_ask": "EURUSD_ask * USDMID",
+
+  "GBPTRY_bid": "GBPUSD_bid * USDMID",
+  "GBPTRY_ask": "GBPUSD_ask * USDMID"
+}

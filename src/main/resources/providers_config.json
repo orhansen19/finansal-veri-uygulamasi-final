@@ -1,0 +1,17 @@
+[
+  {
+    "type": "tcp",
+    "className": "com.orhan.finans.simulation.TcpRateProvider",
+    "platformName": "PF1",
+    "port": 8081,
+    "configFileName": "tcp_config.json",
+    "enabled": true
+  },
+  {
+    "type": "rest",
+    "className": "com.orhan.finans.simulation.rest.RestRateProvider",
+    "platformName": "PF2",
+    "configFileName": "rest_config.json",
+    "enabled": true
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "intervalSeconds": 3,
+  "minPrice": 33.0,
+  "maxPrice": 35.0,
+  "symbols": ["USDTRY", "EURUSD", "GBPUSD"]
+}
